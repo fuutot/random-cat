@@ -23,7 +23,7 @@ export function CatImage({ url }: CatImageProps) {
   return (
     <div className={styles.page}>
       <button onClick={refreshImage} className={styles.button}>
-        Refresh
+        次の猫ちゃん
       </button>
       <div className={styles.frame}>
         {imageUrl && <img src={imageUrl} alt="A random cat" className={styles.img} />}
